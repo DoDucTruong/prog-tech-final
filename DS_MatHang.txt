@@ -1,0 +1,8 @@
+MaHang     TenHang              DonViTinh      DonGia  SoLuong
+--------------------------------------------------------------
+MH01       Banh mi              Cai           8000.00       36
+MH02       Banh bong lan        Chiec        10000.00       12
+MH03       Banh chuoi           Chiec         7000.00       10
+MH04       Banh dau xanh        Hop          40000.00        5
+MH05       Banh khoai           Chiec         5000.00        6
+MH07       Banh rom             Chiec           10.00       30

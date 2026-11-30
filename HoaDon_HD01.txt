@@ -1,0 +1,10 @@
+===== HOA DON BAN HANG =====
+So HD: HD01
+Ngay: 05/06/2024
+MaHang     TenHang                 SL          DonGia       ThanhTien
+MH01       Banh mi                  3         8000.00        24000.00
+
+-----------------------------------------------
+Tong tien hang     : 24000.00
+Chiet khau (5%): 1200.00
+Tong thanh toan    : 22800.00

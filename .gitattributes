@@ -1,0 +1,22 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.xlsx binary
+*.xlsm binary
+*.docx binary
+*.pptx binary
+*.zip binary
+*.7z binary
+*.rar binary
+*.pdf binary
+*.png binary
+*.dwg binary
+*.bin binary
+*.BIN binary
+*.exe binary
